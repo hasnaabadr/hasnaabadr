@@ -13,7 +13,14 @@ Computer Science graduate interested in Data Analytics, exploring data, uncoveri
 - Python – Data Analysis
 
 ### Featured Projects
+### 1. World Layoffs – SQL Data Analysis
+An end-to-end SQL project using MySQL to clean and analyze global layoffs data.
 
+- Cleaned and standardized the dataset using SQL.
+- Performed exploratory data analysis to identify layoff trends across companies, industries, and countries.
+- Used CTEs, Window Functions, Self-Joins, and Aggregate Functions.
+
+[View Project on GitHub](https://github.com/hasnaabadr/world-layoffs-sql-analysis)
 
 ### Connect with Me
 

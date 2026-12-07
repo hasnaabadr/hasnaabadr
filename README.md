@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**hasnaabadr/hasnaabadr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Hasnaa Badr 👋
 
-Here are some ideas to get you started:
+### Junior Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science graduate interested in Data Analytics, exploring data, uncovering insights, and supporting data-driven business decisions.
+
+### Tools & Skills
+
+- SQL – Data Cleaning and Exploratory Data Analysis
+- Excel – Data Analysis, Power Query, Pivot Tables, Dashboards
+- Power BI – Data Visualization and Interactive Dashboards
+- Python – Data Analysis
+
+### Featured Projects
+
+
+### Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/hasnaa-badr/)
+- [GitHub](https://github.com/hasnaabadr)
